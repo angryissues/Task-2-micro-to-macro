@@ -1,0 +1,23 @@
+[
+  {
+    "start_year": 2015,
+    "variants": 115,
+    "valid_probabilities": true,
+    "matched_means": true,
+    "unique_people": true
+  },
+  {
+    "start_year": 2017,
+    "variants": 115,
+    "valid_probabilities": true,
+    "matched_means": true,
+    "unique_people": true
+  },
+  {
+    "start_year": 2019,
+    "variants": 115,
+    "valid_probabilities": true,
+    "matched_means": true,
+    "unique_people": true
+  }
+]

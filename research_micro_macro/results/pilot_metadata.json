@@ -1,0 +1,45 @@
+{
+  "status": "EXPLORATORY: A2 target and linkage provenance unresolved; not confirmation; no multi-step conclusions",
+  "splits": [
+    {
+      "start": 2015,
+      "train": 23993,
+      "calibration": 13909,
+      "test": 6939
+    },
+    {
+      "start": 2017,
+      "train": 37902,
+      "calibration": 14148,
+      "test": 6945
+    },
+    {
+      "start": 2019,
+      "train": 52050,
+      "calibration": 13756,
+      "test": 6738
+    }
+  ],
+  "features": [
+    "age",
+    "sex",
+    "education",
+    "region",
+    "settlement",
+    "marital",
+    "occupation",
+    "wage",
+    "hours"
+  ],
+  "history": [
+    "observed_previous_transition"
+  ],
+  "excluded_unverified": [
+    "prior_job_change",
+    "tenure",
+    "history_years",
+    "wage_change",
+    "occupation_changed"
+  ],
+  "data_sha256": "80a39110959000b97a232e1873e3b8022fd1ab95be1cc6fccd79ecbb7d792163"
+}

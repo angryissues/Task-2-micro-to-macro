@@ -1,0 +1,5 @@
+"check","passed"
+"unique_person_year",TRUE
+"all_adjacent_intervals_one_year",TRUE
+"observed_outcomes_require_adjacent",TRUE
+"source_education_codes_known",TRUE

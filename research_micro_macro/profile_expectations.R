@@ -1,0 +1,10 @@
+#!/usr/bin/env Rscript
+suppressPackageStartupMessages({library(haven);library(dplyr)})
+args<-commandArgs(trailingOnly=TRUE);stopifnot(length(args)==2)
+d<-read_sav(args[[1]],col_select=c('year','j310','j22','j31'))
+codes<-lapply(d,function(x)list(label=attr(x,'label',exact=TRUE),codes=attr(x,'labels',exact=TRUE)))
+dir.create(args[[2]],recursive=TRUE,showWarnings=FALSE)
+capture.output(dput(codes),file=file.path(args[[2]],'expectations_definitions.txt'))
+d<-as.data.frame(lapply(d,as.numeric))
+s<-d %>% group_by(year) %>% summarise(j310_valid=sum(j310>=0&j310<=100,na.rm=TRUE),j22_valid=sum(j22 %in% 1:5),j31_valid=sum(j31 %in% 1:5),.groups='drop')
+write.csv(s,file.path(args[[2]],'expectations_availability.csv'),row.names=FALSE)

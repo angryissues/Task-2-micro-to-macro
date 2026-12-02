@@ -1,0 +1,13 @@
+start,model,n_train,n_calibration,n_cohort,temperature
+2015,hgb_history,25134,14547,7802,1.05
+2015,hgb_no_history,25134,14547,7802,1.05
+2015,logistic_history,25134,14547,7802,1.0
+2015,hgb_rich_history,25134,14547,7802,1.1
+2017,hgb_history,39681,14864,7957,1.0
+2017,hgb_no_history,39681,14864,7957,1.0
+2017,logistic_history,39681,14864,7957,1.0
+2017,hgb_rich_history,39681,14864,7957,1.0
+2019,hgb_history,54545,14365,7575,1.0
+2019,hgb_no_history,54545,14365,7575,1.0
+2019,logistic_history,54545,14365,7575,1.0
+2019,hgb_rich_history,54545,14365,7575,1.0
